@@ -1,0 +1,14 @@
+/* Home page accents, built on the tokens in styles.css */
+
+.page-home .page-title {
+    max-width: 720px;
+}
+
+.page-home .page-card {
+    border-top: 3px solid var(--color-accent);
+}
+
+.page-home .page-card-icon {
+    background: rgba(232, 135, 60, 0.14);
+    border-radius: 12px;
+}
