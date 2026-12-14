@@ -68,7 +68,19 @@ export function createHomeContent() {
     foodArt.src = foodImage;
     foodArt.alt = "Anime-style illustration of ramen, pizza, a burger and other dishes dropping";
 
-    hero.append(heroBg, foodArt);
+    const heroHeading = el("div", "home-hero-heading");
+    const heroTitle = el("h1", "home-hero-title");
+    heroTitle.append(
+        el("span", "home-hero-title-line", "Welcome to"),
+        el("span", "home-hero-title-line is-accent", "Yummy.")
+    );
+    heroHeading.append(
+        el("p", "home-hero-kicker", "Kitchen & Bar"),
+        heroTitle,
+        el("p", "home-hero-subtitle", "Good food, good mood. Pull up a seat.")
+    );
+
+    hero.append(heroBg, foodArt, heroHeading);
     page.appendChild(hero);
 
     /* ---------- Trust strip ---------- */
