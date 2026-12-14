@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 900" role="img" aria-label="Anime-style dishes dropping">
+    <!-- Three-tone palette: deep navy #061252, white #f4fbff, cyan #24e5ff -->
+
+    <!-- falling speed lines -->
+    <g fill="none" stroke-linecap="round">
+        <path d="M 700 20 L 360 620" stroke="#24e5ff" stroke-width="5" opacity=".55"/>
+        <path d="M 720 140 L 430 740" stroke="#f4fbff" stroke-width="3" opacity=".35"/>
+        <path d="M 640 -20 L 230 640" stroke="#24e5ff" stroke-width="3" opacity=".4"/>
+        <path d="M 720 320 L 560 860" stroke="#f4fbff" stroke-width="4" opacity=".28"/>
+        <path d="M 560 -30 L 150 520" stroke="#24e5ff" stroke-width="4" opacity=".45"/>
+        <path d="M 720 500 L 640 880" stroke="#24e5ff" stroke-width="3" opacity=".3"/>
+    </g>
+
+    <!-- graphic impact shapes -->
+    <path d="M 360 120 C 470 190 520 300 470 420 C 570 470 540 620 430 690 C 350 790 170 760 130 650 C 50 580 100 440 180 380 C 150 260 240 140 360 120 Z"
+          fill="#061252" opacity=".28"/>
+    <path d="M 380 170 C 460 230 490 320 450 410 C 520 470 500 580 410 640 C 340 710 210 690 180 600 C 120 540 160 440 220 390 C 200 300 280 200 380 170 Z"
+          fill="#24e5ff" opacity=".2"/>
+
+    <!-- pizza slice -->
+    <g transform="translate(120 190) rotate(-20)" stroke="#061252" stroke-width="7" stroke-linejoin="round">
+        <path d="M 0 0 L 170 34 L 58 224 Z" fill="#f4fbff"/>
+        <path d="M 0 0 L 170 34 L 158 62 L -8 24 Z" fill="#061252"/>
+        <circle cx="60" cy="70" r="17" fill="#061252"/>
+        <circle cx="112" cy="92" r="15" fill="#061252"/>
+        <circle cx="74" cy="138" r="14" fill="#061252"/>
+        <path d="M 96 60 Q 110 110 92 160" fill="none" stroke="#24e5ff" stroke-width="8"/>
+        <path d="M 58 224 Q 66 250 84 232" fill="none" stroke="#24e5ff" stroke-width="10"/>
+    </g>
+
+    <!-- burger -->
+    <g transform="translate(510 120) rotate(14)" stroke="#061252" stroke-width="7" stroke-linejoin="round">
+        <path d="M -100 70 Q 0 130 100 70 L 88 116 Q 0 170 -88 116 Z" fill="#f4fbff"/>
+        <path d="M -104 52 Q 0 105 104 52 L 100 78 Q 0 132 -100 78 Z" fill="#061252"/>
+        <path d="M -108 44 Q -70 20 -30 44 T 50 42 T 108 46 Q 90 70 60 50 T 0 58 T -60 50 T -108 44 Z" fill="#24e5ff"/>
+        <path d="M -96 30 Q 0 82 96 30 L 92 56 Q 0 108 -92 56 Z" fill="#f4fbff"/>
+        <path d="M -104 12 Q -100 -62 0 -64 Q 100 -62 104 12 Q 0 56 -104 12 Z" fill="#f4fbff"/>
+        <g fill="#24e5ff" stroke="none">
+            <ellipse cx="-50" cy="-30" rx="8" ry="4" transform="rotate(-18 -50 -30)"/>
+            <ellipse cx="-5" cy="-44" rx="8" ry="4" transform="rotate(8 -5 -44)"/>
+            <ellipse cx="45" cy="-28" rx="8" ry="4" transform="rotate(-12 45 -28)"/>
+            <ellipse cx="72" cy="-6" rx="7" ry="4" transform="rotate(20 72 -6)"/>
+        </g>
+    </g>
+
+    <!-- drink cup -->
+    <g transform="translate(330 70) rotate(-10)" stroke="#061252" stroke-width="7" stroke-linejoin="round">
+        <path d="M -52 -10 L -38 120 Q 0 138 38 120 L 52 -10 Z" fill="#f4fbff"/>
+        <path d="M -38 30 L -30 110 Q 0 124 30 110 L 38 30 Z" fill="#24e5ff" stroke="none" opacity=".9"/>
+        <path d="M -60 -18 L 60 -18 L 52 6 L -52 6 Z" fill="#24e5ff"/>
+        <path d="M 16 -20 L 44 -110" fill="none" stroke="#f4fbff" stroke-width="11" stroke-linecap="round"/>
+        <path d="M -26 56 L -18 96" fill="none" stroke="#24e5ff" stroke-width="6" stroke-linecap="round" opacity=".8"/>
+        <circle cx="8" cy="64" r="10" fill="#f4fbff" stroke="none"/>
+    </g>
+
+    <!-- strawberry -->
+    <g transform="translate(120 470) rotate(18)" stroke="#061252" stroke-width="7" stroke-linejoin="round">
+        <path d="M 0 -30 C 80 -40 96 30 40 96 C 18 124 0 138 0 138 C 0 138 -18 124 -40 96 C -96 30 -80 -40 0 -30 Z" fill="#24e5ff"/>
+        <g fill="#f4fbff" stroke="none">
+            <ellipse cx="-38" cy="10" rx="4" ry="8" transform="rotate(-20 -38 10)"/>
+            <ellipse cx="8" cy="-2" rx="4" ry="8"/>
+            <ellipse cx="48" cy="14" rx="4" ry="8" transform="rotate(18 48 14)"/>
+            <ellipse cx="-26" cy="60" rx="4" ry="8" transform="rotate(-12 -26 60)"/>
+            <ellipse cx="20" cy="62" rx="4" ry="8" transform="rotate(12 20 62)"/>
+        </g>
+        <path d="M 0 -34 Q -50 -70 -66 -40 Q -34 -46 0 -30 Q 34 -46 66 -40 Q 50 -70 0 -34 Z" fill="#f4fbff"/>
+        <path d="M 0 -34 L 0 -74" fill="none" stroke="#f4fbff" stroke-width="9" stroke-linecap="round"/>
+    </g>
+
+    <!-- doughnut -->
+    <g transform="translate(580 400) rotate(-14)" stroke="#061252" stroke-width="7">
+        <circle cx="0" cy="0" r="88" fill="#24e5ff"/>
+        <circle cx="0" cy="0" r="32" fill="#f4fbff"/>
+        <g stroke-width="6" stroke-linecap="round">
+            <path d="M -60 -30 L -48 -38" stroke="#061252"/>
+            <path d="M -20 -66 L -8 -72" stroke="#f4fbff"/>
+            <path d="M 34 -58 L 46 -64" stroke="#061252"/>
+            <path d="M 62 -8 L 76 -10" stroke="#f4fbff"/>
+            <path d="M 44 52 L 56 60" stroke="#061252"/>
+            <path d="M -16 68 L -4 72" stroke="#f4fbff"/>
+            <path d="M -66 26 L -52 24" stroke="#061252"/>
+        </g>
+        <path d="M -70 -20 Q -40 -70 20 -66" fill="none" stroke="#f4fbff" stroke-width="7" opacity=".6"/>
+    </g>
+
+    <!-- ramen bowl -->
+    <g transform="translate(350 630)" stroke="#061252" stroke-width="8" stroke-linejoin="round" stroke-linecap="round">
+        <g fill="none" stroke="#24e5ff" stroke-width="6" opacity=".85">
+            <path d="M -72 -150 C -108 -192 -42 -214 -74 -256"/>
+            <path d="M -4 -168 C -40 -212 28 -234 -6 -276"/>
+            <path d="M 64 -150 C 30 -192 96 -214 64 -256"/>
+        </g>
+        <path d="M -170 -220 L 30 -80" stroke-width="11"/>
+        <path d="M -150 -242 L 50 -102" stroke-width="11"/>
+        <path d="M -196 -28 Q 0 44 196 -28 L 154 116 Q 0 188 -154 116 Z" fill="#f4fbff"/>
+        <path d="M -196 -28 Q 0 44 196 -28" fill="none" stroke="#24e5ff" stroke-width="5" opacity=".8"/>
+        <ellipse cx="0" cy="-30" rx="196" ry="64" fill="#f4fbff"/>
+        <ellipse cx="0" cy="-30" rx="174" ry="50" fill="#061252"/>
+        <g fill="none" stroke="#24e5ff" stroke-width="10">
+            <path d="M -132 -42 C -92 -74 -42 -12 0 -48 C 42 -84 92 -22 132 -52"/>
+            <path d="M -122 -20 C -82 -52 -32 10 8 -26 C 48 -62 98 0 136 -30"/>
+        </g>
+        <ellipse cx="-76" cy="-48" rx="44" ry="31" fill="#f4fbff"/>
+        <circle cx="-76" cy="-48" r="19" fill="#24e5ff"/>
+        <circle cx="-82" cy="-55" r="6" fill="#f4fbff" stroke="none" opacity=".85"/>
+        <path d="M 62 -96 L 124 -84 L 112 -18 L 52 -30 Z" fill="#061252"/>
+        <path d="M 74 -88 L 108 -80" fill="none" stroke="#24e5ff" stroke-width="5" opacity=".7"/>
+        <g fill="#24e5ff" stroke="none">
+            <circle cx="20" cy="-62" r="6"/>
+            <circle cx="-22" cy="-14" r="5"/>
+            <circle cx="96" cy="-36" r="5"/>
+        </g>
+        <path d="M -120 40 Q -60 76 0 60" fill="none" stroke="#24e5ff" stroke-width="6" opacity=".6"/>
+    </g>
+
+    <!-- fried egg -->
+    <g transform="translate(575 770) rotate(14)" stroke="#061252" stroke-width="7" stroke-linejoin="round">
+        <path d="M -92 -10 C -120 -60 -50 -86 -12 -60 C 30 -96 96 -60 80 -10 C 120 30 70 78 22 58 C -20 90 -86 60 -92 -10 Z" fill="#f4fbff"/>
+        <circle cx="0" cy="-4" r="40" fill="#24e5ff"/>
+        <circle cx="-12" cy="-16" r="11" fill="#f4fbff" stroke="none" opacity=".8"/>
+    </g>
+
+    <!-- sparkles -->
+    <g fill="#24e5ff">
+        <path d="M 470 200 L 480 230 L 510 240 L 480 250 L 470 280 L 460 250 L 430 240 L 460 230 Z"/>
+        <path d="M 250 300 L 256 318 L 274 324 L 256 330 L 250 348 L 244 330 L 226 324 L 244 318 Z"/>
+    </g>
+    <g fill="#f4fbff">
+        <path d="M 640 560 L 648 582 L 670 590 L 648 598 L 640 620 L 632 598 L 610 590 L 632 582 Z"/>
+        <path d="M 200 720 L 206 738 L 224 744 L 206 750 L 200 768 L 194 750 L 176 744 L 194 738 Z"/>
+    </g>
+</svg>
