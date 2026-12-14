@@ -1,0 +1,23 @@
+/* Recipes page accents, built on the tokens in styles.css */
+
+.page-recipes .page-card-tag {
+    display: inline-grid;
+    place-items: center;
+    width: 40px;
+    height: 40px;
+    border: 1px solid rgba(232, 135, 60, 0.45);
+    border-radius: 50%;
+    color: var(--color-accent);
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+}
+
+.page-recipes .page-card h2 {
+    color: var(--color-text);
+}
+
+.page-recipes .page-card:hover .page-card-tag {
+    background: var(--color-accent);
+    color: #1b1a17;
+}
