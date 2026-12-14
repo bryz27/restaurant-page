@@ -19,25 +19,35 @@ const views = {
     },
 };
 
+// Build each view once and reuse the nodes instead of recreating the DOM on every click.
+const viewCache = new Map();
+const names = Object.keys(views);
+const buttons = names.map((name) => views[name].button);
+
+function getView(name) {
+    if (!viewCache.has(name)) viewCache.set(name, views[name].render());
+    return viewCache.get(name);
+}
+
 function showPage(name) {
     const active = views[name];
     if (!active) return;
 
-    content.replaceChildren(active.render());
+    content.replaceChildren(getView(name));
 
-    Object.values(views).forEach((view) => {
-        const isCurrent = view === active;
-        view.button.classList.toggle("is-active", isCurrent);
+    buttons.forEach((button) => {
+        const isCurrent = button === active.button;
+        button.classList.toggle("is-active", isCurrent);
         if (isCurrent) {
-            view.button.setAttribute("aria-current", "page");
+            button.setAttribute("aria-current", "page");
         } else {
-            view.button.removeAttribute("aria-current");
+            button.removeAttribute("aria-current");
         }
     });
 }
 
-Object.entries(views).forEach(([name, view]) => {
-    view.button.addEventListener("click", () => showPage(name));
+buttons.forEach((button, index) => {
+    button.addEventListener("click", () => showPage(names[index]));
 });
 
 showPage("home");
