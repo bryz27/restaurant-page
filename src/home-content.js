@@ -340,6 +340,7 @@ export function createHomeContent() {
     page.appendChild(modal);
 
     let lastFocused = null;
+    const modalBullets = new Map();
 
     function openModal(key, trigger) {
         const view = modalViews[key];
@@ -347,7 +348,10 @@ export function createHomeContent() {
         modalEyebrow.textContent = view.eyebrow;
         modalTitle.textContent = view.title;
         modalBody.textContent = view.body;
-        modalList.replaceChildren(...view.bullets.map((bullet) => el("li", null, bullet)));
+        if (!modalBullets.has(key)) {
+            modalBullets.set(key, view.bullets.map((bullet) => el("li", null, bullet)));
+        }
+        modalList.replaceChildren(...modalBullets.get(key));
         lastFocused = trigger || null;
         modal.hidden = false;
         document.body.style.overflow = "hidden";
