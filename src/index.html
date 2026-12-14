@@ -5,20 +5,24 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <script type="module" src="./index.js" defer></script>
+    <link rel="stylesheet" href="./styles.css">
     <title>Restaurant Page</title>
 </head>
 
 <body>
-    <header>
-        <nav>
-            <button class="btnHome">Home</button>
+    <header class="site-header">
+        <a href="#" class="brand" aria-label="Savor home">
+            <span class="brand-mark" aria-hidden="true">&#127860;</span>
+            <span class="brand-name">Savor<span class="brand-accent">.</span></span>
+        </a>
+
+        <nav class="main-nav" aria-label="Main navigation">
+            <button class="nav-link btnHome is-active" type="button">Home</button>
+            <button class="nav-link btnRecipes" type="button">Recipes</button>
+            <button class="nav-link btnAbout" type="button">About</button>
         </nav>
-        <nav>
-            <button class="btnMenu">Menu</button>
-        </nav>
-        <nav>
-            <button class="btnAbout">About</button>
-        </nav>
+
+        <a href="#reservations" class="reserve-btn">Book a Table</a>
     </header>
 
     <div id="content"></div>
