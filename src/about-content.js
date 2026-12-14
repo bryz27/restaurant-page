@@ -21,7 +21,7 @@ export function createAboutContent() {
     [
         ["Name", "Brynner Jay A. Antiquesa"],
         ["Course", "The Odin Project"],
-        ["Model Used", "Hy4 flash Free (hy4-flash-free)"],
+        ["Model Used", "Hy4 flash Free (hy4-flash-free), SubQ Savant 1.4 Free (subq-savant-1.4-free)"],
     ].forEach(([label, value]) => {
         const row = el("div", "about-attribution-row");
         row.append(el("dt", "about-attribution-label", label), el("dd", "about-attribution-value", value));
