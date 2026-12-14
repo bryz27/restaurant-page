@@ -49,17 +49,6 @@ body {
     box-shadow: var(--shadow), 0 12px 0 -8px rgba(255, 45, 148, 0.5);
 }
 
-.site-header::before {
-    content: "";
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 180px;
-    height: 3px;
-    background: var(--p3-magenta);
-    transform: skewX(-24deg);
-}
-
 /* Brand */
 .brand {
     display: inline-flex;
