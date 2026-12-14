@@ -1,63 +1,33 @@
 import "./style3.css";
 
+function el(tag, className, text) {
+    const node = document.createElement(tag);
+    if (className) node.className = className;
+    if (text !== undefined) node.textContent = text;
+    return node;
+}
+
 export function createAboutContent() {
-    const page = document.createElement("section");
-    page.className = "page page-about";
+    const page = el("section", "page page-about");
     page.id = "about-content";
 
-    const eyebrow = document.createElement("p");
-    eyebrow.className = "page-eyebrow";
-    eyebrow.textContent = "Our story";
+    page.append(
+        el("p", "page-eyebrow", "Project attribution"),
+        el("h1", "page-title", "Built by Brynner."),
+        el("p", "page-lead", "Credit where it is due.")
+    );
 
-    const title = document.createElement("h1");
-    title.className = "page-title";
-    title.textContent = "A little about Yummy.";
-
-    const lead = document.createElement("p");
-    lead.className = "page-lead";
-    lead.textContent =
-        "We started with one small kitchen and a simple idea: feed people well, without the pretense. That idea still guides everything we do.";
-
-    const grid = document.createElement("div");
-    grid.className = "page-grid";
-
-    const details = [
-        {
-            icon: "\u{1F373}",
-            title: "Our kitchen",
-            text: "Open, busy, and always smelling like something good.",
-        },
-        {
-            icon: "\u{1F91D}",
-            title: "Our people",
-            text: "A small team that treats every guest like a regular.",
-        },
-        {
-            icon: "\u{1F30C}",
-            title: "Our promise",
-            text: "Honest ingredients and a seat waiting for you.",
-        },
-    ];
-
-    details.forEach(({ icon, title: itemTitle, text }) => {
-        const card = document.createElement("article");
-        card.className = "page-card";
-
-        const cardIcon = document.createElement("span");
-        cardIcon.className = "page-card-icon";
-        cardIcon.setAttribute("aria-hidden", "true");
-        cardIcon.textContent = icon;
-
-        const cardTitle = document.createElement("h2");
-        cardTitle.textContent = itemTitle;
-
-        const cardText = document.createElement("p");
-        cardText.textContent = text;
-
-        card.append(cardIcon, cardTitle, cardText);
-        grid.appendChild(card);
+    const attribution = el("dl", "about-attribution");
+    [
+        ["Name", "Brynner Jay A. Antiquesa"],
+        ["Course", "The Odin Project"],
+        ["Model Used", "Hy4 flash Free (hy4-flash-free)"],
+    ].forEach(([label, value]) => {
+        const row = el("div", "about-attribution-row");
+        row.append(el("dt", "about-attribution-label", label), el("dd", "about-attribution-value", value));
+        attribution.appendChild(row);
     });
 
-    page.append(eyebrow, title, lead, grid);
+    page.appendChild(attribution);
     return page;
 }
