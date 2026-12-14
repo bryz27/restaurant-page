@@ -63,6 +63,7 @@
 /* ---------- Hero: full-viewport underwater scene ---------- */
 .page.page-home {
     padding-top: 0;
+    animation: none;
 }
 
 .home-hero {
