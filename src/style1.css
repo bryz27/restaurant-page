@@ -1,14 +1,17 @@
-/* Home page accents, built on the tokens in styles.css */
+/* Home page accents, using the P3R palette from styles.css */
 
 .page-home .page-title {
-    max-width: 720px;
+    max-width: 900px;
 }
 
-.page-home .page-card {
-    border-top: 3px solid var(--color-accent);
+.page-home .page-card:nth-child(odd)::before {
+    background: var(--p3-cyan);
 }
 
 .page-home .page-card-icon {
-    background: rgba(232, 135, 60, 0.14);
-    border-radius: 12px;
+    background: rgba(36, 229, 255, 0.16);
+}
+
+.page-home .page-card:hover {
+    border-color: var(--p3-magenta);
 }
