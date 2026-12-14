@@ -1,5 +1,9 @@
 /* Recipes page - P3R palette, list with details on the side */
 
+.page.page-recipes {
+    animation: none;
+}
+
 /* ---------- Search ---------- */
 .recipe-search {
     display: flex;
@@ -80,7 +84,6 @@
     text-align: left;
     cursor: pointer;
     clip-path: polygon(0 0, calc(100% - 18px) 0, 100% 18px, 100% 100%, 0 100%);
-    transition: border-color 0.2s ease, background-color 0.2s ease, transform 0.2s ease;
 }
 
 .recipe-row:hover,
