@@ -1,0 +1,13 @@
+/* About page accents, built on the tokens in styles.css */
+
+.page-about .page-lead {
+    max-width: 760px;
+}
+
+.page-about .page-card {
+    background: linear-gradient(160deg, rgba(232, 135, 60, 0.12), rgba(255, 255, 255, 0.03));
+}
+
+.page-about .page-card-icon {
+    color: var(--color-accent);
+}
