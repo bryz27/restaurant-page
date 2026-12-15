@@ -1,23 +1,6 @@
-import path from "node:path";
+import { merge } from 'webpack-merge';
+import common from './webpack.config.js'
 
-export default {
-    mode: "production",
-    entry: "./src/index.html",
-    output: {
-        module: true,
-        path: path.resolve(import.meta.dirname, "dist"),
-        clean: true,
-    },
-    devtool: "eval-source-map",
-    devServer: {
-        watchFiles: ["./src/index.html"],
-    },
-    module: {
-        rules: [
-            {
-                test: /\.(png|svg|jpg|jpeg|gif)$/i,
-                type: "asset/resource",
-            },
-        ],
-    },
-};
+export default merge(common, {
+    mode: 'production',
+});
