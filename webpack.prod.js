@@ -3,4 +3,5 @@ import common from './webpack.config.js'
 
 export default merge(common, {
     mode: 'production',
+    devtool: 'source-map',
 });
